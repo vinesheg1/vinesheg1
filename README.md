@@ -117,6 +117,7 @@ A passionate Fullstack Architect from Kochi, India
   <a href="https://credly.com/92429b68-f325-4849-8b70-7993e47b7464" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/aa463b72-a112-4858-8677-7cae3e00ec2e/blob" width="100" height="100" alt="Professional Agentic Architect Certification" title="Professional Agentic Architect Certification"/></a>
   <a href="https://credly.com/fae60486-4a57-4055-acef-80afb727a1d0" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob" width="100" height="100" alt="Claude Certified Architect - Professional" title="Claude Certified Architect - Professional"/></a>
   <a href="https://credly.com/59821ea6-4aba-4fa1-984a-3995565170a6" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" width="100" height="100" alt="Claude Certified Architect - Foundations" title="Claude Certified Architect - Foundations"/></a>
+  <a href="https://credly.com/3cd3030f-8930-468a-acac-47590986205d" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob" width="100" height="100" alt="Claude Certified Developer - Professional" title="Claude Certified Developer - Professional"/></a>
   <a href="https://credly.com/80140ac7-4f2d-4732-a4c5-6d4afe47da7a" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" width="100" height="100" alt="Claude Certified Developer - Foundations" title="Claude Certified Developer - Foundations"/></a>
   <a href="https://credly.com/61162e95-bcf5-4caf-8c39-4b17e7f8a7e9" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" width="100" height="100" alt="Claude Certified Associate - Foundations" title="Claude Certified Associate - Foundations"/></a>
   <a href="https://credly.com/2c8b4737-813e-46d4-b16e-852025f8d743" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/14be11f8-a5c2-4465-b04c-97229f1e3ae2/blob" width="100" height="100" alt="Build with Gemini - Track 2: Platform IT Developer" title="Build with Gemini - Track 2: Platform IT Developer"/></a>
@@ -261,74 +262,83 @@ A passionate Fullstack Architect from Kochi, India
   <img src="https://img.shields.io/badge/Production%20reliability-0891b2" alt="Production reliability" title="Production reliability" style="margin:5px;"/>
   <img src="https://img.shields.io/badge/Structured%20output-ea580c" alt="Structured output" title="Structured output" style="margin:5px;"/>
   <img src="https://img.shields.io/badge/Tool%20%26%20MCP%20design-be185d" alt="Tool &amp; MCP design" title="Tool &amp; MCP design" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Agent%20development-16a34a" alt="Agent development" title="Agent development" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Application%20Security-2563eb" alt="Application Security" title="Application Security" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Claude%20API%20integration-9333ea" alt="Claude API integration" title="Claude API integration" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Eval%20%26%20debugging-dc2626" alt="Eval &amp; debugging" title="Eval &amp; debugging" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/MCP%20Server%20Development-d97706" alt="MCP Server Development" title="MCP Server Development" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Model%20Optimization-0f766e" alt="Model Optimization" title="Model Optimization" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Claude%20Projects-7c3aed" alt="Claude Projects" title="Claude Projects" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Knowledge%20Management-0891b2" alt="Knowledge Management" title="Knowledge Management" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Model%20Selection-ea580c" alt="Model Selection" title="Model Selection" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Output%20evaluation-be185d" alt="Output evaluation" title="Output evaluation" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Troubleshooting-16a34a" alt="Troubleshooting" title="Troubleshooting" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Workflow%20Integration-2563eb" alt="Workflow Integration" title="Workflow Integration" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Anti%20Gravity-9333ea" alt="Anti Gravity" title="Anti Gravity" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Google%20Cloud-dc2626" alt="Google Cloud" title="Google Cloud" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Agent%20Development%20Kit-d97706" alt="Agent Development Kit" title="Agent Development Kit" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Agents-0f766e" alt="Agents" title="Agents" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Memory%20Management-7c3aed" alt="Memory Management" title="Memory Management" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Software%20Development-0891b2" alt="Software Development" title="Software Development" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence%20Applications-ea580c" alt="Artificial Intelligence Applications" title="Artificial Intelligence Applications" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Business%20Acumen-be185d" alt="Business Acumen" title="Business Acumen" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Business%20Analysis-16a34a" alt="Business Analysis" title="Business Analysis" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Business%20Awareness-2563eb" alt="Business Awareness" title="Business Awareness" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Strategic%20Business%20Units-9333ea" alt="Strategic Business Units" title="Strategic Business Units" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/AI%20and%20ML%20on%20AWS%20-%20Foundational-dc2626" alt="AI and ML on AWS - Foundational" title="AI and ML on AWS - Foundational" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/AWS-d97706" alt="AWS" title="AWS" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/AWS%20Certification-0f766e" alt="AWS Certification" title="AWS Certification" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/AWS%20Cloud-7c3aed" alt="AWS Cloud" title="AWS Cloud" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Amazon%20Web%20Services-0891b2" alt="Amazon Web Services" title="Amazon Web Services" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Cloud%20Certification-ea580c" alt="Cloud Certification" title="Cloud Certification" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Foundation%20Models-be185d" alt="Foundation Models" title="Foundation Models" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning%20(ML)-16a34a" alt="Machine Learning (ML)" title="Machine Learning (ML)" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Cloud%20Platform-2563eb" alt="Cloud Platform" title="Cloud Platform" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Cloud%20Services-9333ea" alt="Cloud Services" title="Cloud Services" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Agent%20Evaluation-dc2626" alt="Agent Evaluation" title="Agent Evaluation" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Evaluation%20Strategy-d97706" alt="Evaluation Strategy" title="Evaluation Strategy" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Hands-on%20Learning-0f766e" alt="Hands-on Learning" title="Hands-on Learning" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Agent%20Engine-7c3aed" alt="Agent Engine" title="Agent Engine" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Application%20Development-0891b2" alt="Application Development" title="Application Development" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Dealing%20With%20Ambiguity-ea580c" alt="Dealing With Ambiguity" title="Dealing With Ambiguity" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Google%20Workspace-be185d" alt="Google Workspace" title="Google Workspace" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Internal%20Relations-16a34a" alt="Internal Relations" title="Internal Relations" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Secure%20Environments-2563eb" alt="Secure Environments" title="Secure Environments" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/System%20Deployment-9333ea" alt="System Deployment" title="System Deployment" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Agent%20Gateaway-dc2626" alt="Agent Gateaway" title="Agent Gateaway" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Agent%20governance-d97706" alt="Agent governance" title="Agent governance" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/ADK-0f766e" alt="ADK" title="ADK" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Coding%20Practices-7c3aed" alt="Coding Practices" title="Coding Practices" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Design%20Patterns-0891b2" alt="Design Patterns" title="Design Patterns" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Design%20Process-ea580c" alt="Design Process" title="Design Process" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/AI%20%26%20ML-be185d" alt="AI &amp; ML" title="AI &amp; ML" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-16a34a" alt="Machine Learning" title="Machine Learning" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Algorithms-2563eb" alt="Algorithms" title="Algorithms" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Logic-9333ea" alt="Logic" title="Logic" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Math-dc2626" alt="Math" title="Math" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Natural%20Language%20Processing-d97706" alt="Natural Language Processing" title="Natural Language Processing" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Application%20Developer-0f766e" alt="Application Developer" title="Application Developer" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/CSS3-7c3aed" alt="CSS3" title="CSS3" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Data%20Security-0891b2" alt="Data Security" title="Data Security" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Data%20Validation-ea580c" alt="Data Validation" title="Data Validation" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/HTML5-be185d" alt="HTML5" title="HTML5" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/JavaScript-16a34a" alt="JavaScript" title="JavaScript" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Object-based%20Programming-2563eb" alt="Object-based Programming" title="Object-based Programming" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Visual%20Studio-9333ea" alt="Visual Studio" title="Visual Studio" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Web%20Applications-dc2626" alt="Web Applications" title="Web Applications" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Web%20Developer-d97706" alt="Web Developer" title="Web Developer" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Software%20Architecture-0f766e" alt="Software Architecture" title="Software Architecture" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Software%20Design-7c3aed" alt="Software Design" title="Software Design" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Containers-0891b2" alt="Containers" title="Containers" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/AI%20Agent%20Security-16a34a" alt="AI Agent Security" title="AI Agent Security" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/AI%20Incident%20Response-2563eb" alt="AI Incident Response" title="AI Incident Response" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agent%20Fleet%20Operations-9333ea" alt="Agent Fleet Operations" title="Agent Fleet Operations" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Claude%20Reliability-dc2626" alt="Claude Reliability" title="Claude Reliability" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Cost%20and%20Latency-d97706" alt="Cost and Latency" title="Cost and Latency" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Engineering-0f766e" alt="Engineering" title="Engineering" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-7c3aed" alt="LLM Evaluation" title="LLM Evaluation" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/LLM%20Observability-0891b2" alt="LLM Observability" title="LLM Observability" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Optimization-ea580c" alt="Optimization" title="Optimization" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agent%20development-be185d" alt="Agent development" title="Agent development" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Application%20Security-16a34a" alt="Application Security" title="Application Security" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Claude%20API%20integration-2563eb" alt="Claude API integration" title="Claude API integration" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Eval%20%26%20debugging-9333ea" alt="Eval &amp; debugging" title="Eval &amp; debugging" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/MCP%20Server%20Development-dc2626" alt="MCP Server Development" title="MCP Server Development" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Model%20Optimization-d97706" alt="Model Optimization" title="Model Optimization" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Claude%20Projects-0f766e" alt="Claude Projects" title="Claude Projects" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Knowledge%20Management-7c3aed" alt="Knowledge Management" title="Knowledge Management" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Model%20Selection-0891b2" alt="Model Selection" title="Model Selection" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Output%20evaluation-ea580c" alt="Output evaluation" title="Output evaluation" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Troubleshooting-be185d" alt="Troubleshooting" title="Troubleshooting" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Workflow%20Integration-16a34a" alt="Workflow Integration" title="Workflow Integration" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Anti%20Gravity-2563eb" alt="Anti Gravity" title="Anti Gravity" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Google%20Cloud-9333ea" alt="Google Cloud" title="Google Cloud" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agent%20Development%20Kit-dc2626" alt="Agent Development Kit" title="Agent Development Kit" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agents-d97706" alt="Agents" title="Agents" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Memory%20Management-0f766e" alt="Memory Management" title="Memory Management" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Software%20Development-7c3aed" alt="Software Development" title="Software Development" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence%20Applications-0891b2" alt="Artificial Intelligence Applications" title="Artificial Intelligence Applications" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Business%20Acumen-ea580c" alt="Business Acumen" title="Business Acumen" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Business%20Analysis-be185d" alt="Business Analysis" title="Business Analysis" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Business%20Awareness-16a34a" alt="Business Awareness" title="Business Awareness" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Strategic%20Business%20Units-2563eb" alt="Strategic Business Units" title="Strategic Business Units" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/AI%20and%20ML%20on%20AWS%20-%20Foundational-9333ea" alt="AI and ML on AWS - Foundational" title="AI and ML on AWS - Foundational" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/AWS-dc2626" alt="AWS" title="AWS" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/AWS%20Certification-d97706" alt="AWS Certification" title="AWS Certification" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/AWS%20Cloud-0f766e" alt="AWS Cloud" title="AWS Cloud" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Amazon%20Web%20Services-7c3aed" alt="Amazon Web Services" title="Amazon Web Services" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Cloud%20Certification-0891b2" alt="Cloud Certification" title="Cloud Certification" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Foundation%20Models-ea580c" alt="Foundation Models" title="Foundation Models" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning%20(ML)-be185d" alt="Machine Learning (ML)" title="Machine Learning (ML)" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Cloud%20Platform-16a34a" alt="Cloud Platform" title="Cloud Platform" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Cloud%20Services-2563eb" alt="Cloud Services" title="Cloud Services" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agent%20Evaluation-9333ea" alt="Agent Evaluation" title="Agent Evaluation" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Evaluation%20Strategy-dc2626" alt="Evaluation Strategy" title="Evaluation Strategy" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Hands-on%20Learning-d97706" alt="Hands-on Learning" title="Hands-on Learning" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agent%20Engine-0f766e" alt="Agent Engine" title="Agent Engine" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Application%20Development-7c3aed" alt="Application Development" title="Application Development" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Dealing%20With%20Ambiguity-0891b2" alt="Dealing With Ambiguity" title="Dealing With Ambiguity" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Google%20Workspace-ea580c" alt="Google Workspace" title="Google Workspace" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Internal%20Relations-be185d" alt="Internal Relations" title="Internal Relations" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Secure%20Environments-16a34a" alt="Secure Environments" title="Secure Environments" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/System%20Deployment-2563eb" alt="System Deployment" title="System Deployment" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agent%20Gateaway-9333ea" alt="Agent Gateaway" title="Agent Gateaway" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Agent%20governance-dc2626" alt="Agent governance" title="Agent governance" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/ADK-d97706" alt="ADK" title="ADK" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Coding%20Practices-0f766e" alt="Coding Practices" title="Coding Practices" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Design%20Patterns-7c3aed" alt="Design Patterns" title="Design Patterns" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Design%20Process-0891b2" alt="Design Process" title="Design Process" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-ea580c" alt="AI &amp; ML" title="AI &amp; ML" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-be185d" alt="Machine Learning" title="Machine Learning" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Algorithms-16a34a" alt="Algorithms" title="Algorithms" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Logic-2563eb" alt="Logic" title="Logic" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Math-9333ea" alt="Math" title="Math" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Natural%20Language%20Processing-dc2626" alt="Natural Language Processing" title="Natural Language Processing" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Application%20Developer-d97706" alt="Application Developer" title="Application Developer" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/CSS3-0f766e" alt="CSS3" title="CSS3" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Data%20Security-7c3aed" alt="Data Security" title="Data Security" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Data%20Validation-0891b2" alt="Data Validation" title="Data Validation" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/HTML5-ea580c" alt="HTML5" title="HTML5" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/JavaScript-be185d" alt="JavaScript" title="JavaScript" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Object-based%20Programming-16a34a" alt="Object-based Programming" title="Object-based Programming" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Visual%20Studio-2563eb" alt="Visual Studio" title="Visual Studio" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Web%20Applications-9333ea" alt="Web Applications" title="Web Applications" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Web%20Developer-dc2626" alt="Web Developer" title="Web Developer" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Software%20Architecture-d97706" alt="Software Architecture" title="Software Architecture" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Software%20Design-0f766e" alt="Software Design" title="Software Design" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Containers-7c3aed" alt="Containers" title="Containers" style="margin:5px;"/>
 </div>
 <!-- END_SECTION:credly-skills -->
 
