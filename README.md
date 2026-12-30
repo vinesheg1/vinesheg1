@@ -144,6 +144,7 @@ A passionate Fullstack Architect from Kochi, India
   <a href="https://credly.com/53858416-ab60-4ff2-b871-b3abc4048ada" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/5bd34e10-23b8-42af-8a14-dd0be95c39e4/6d53791d-41f4-4205-ba60-10930ab8d0fe.png" width="100" height="100" alt="Arch vs Design" title="Arch vs Design"/></a>
   <a href="https://credly.com/997884bd-3a92-4c13-8274-f1aee2b04b30" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/b6afb4c6-af1f-4ffe-8cb7-b00b9db29c53/ccdb7922-240b-4bb8-a089-a2f2b97d8430.png" width="100" height="100" alt="Architect Expectations" title="Architect Expectations"/></a>
   <a href="https://credly.com/ec92c132-f80f-45fc-a37b-dc41292c9e0d" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/82e68c23-3d23-424b-a73a-d991929cc9ce/4e14402e-9653-4fde-b8d0-cf5e129d134d.png" width="100" height="100" alt="Task Decomposition" title="Task Decomposition"/></a>
+  <a href="https://credly.com/b20d0f30-3ab4-451b-908c-461558189a10" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/15fa08e6-ca73-4fa3-94ed-c36f7f157313/blob" width="100" height="100" alt="AWS Cloud Quest: Generative AI Practitioner - Training Badge" title="AWS Cloud Quest: Generative AI Practitioner - Training Badge"/></a>
   <a href="https://credly.com/6b849861-a566-4fcf-99d5-dbf59fa1040f" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/657e35f5-f580-4152-88c2-0c48788d9894/blob" width="100" height="100" alt="Claude Partner Badge - Partner Sales Essentials" title="Claude Partner Badge - Partner Sales Essentials"/></a>
   <a href="https://credly.com/e0306768-d1de-4d31-b981-69d7bcbe1668" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/d750dd1a-93eb-4751-b8ee-fd38fcfed997/blob" width="100" height="100" alt="Connect Agents and MCP Servers to Gemini" title="Connect Agents and MCP Servers to Gemini"/></a>
   <a href="https://credly.com/2a34574d-9917-49b4-9fb5-aff7551a9eda" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin:5px;"><img src="https://images.credly.com/images/7eb8ee6f-a467-4d13-9806-35ff810db4a4/blob" width="100" height="100" alt="Serve and Query Authenticated A2A Agents with ADK" title="Serve and Query Authenticated A2A Agents with ADK"/></a>
@@ -345,12 +346,13 @@ A passionate Fullstack Architect from Kochi, India
   <img src="https://img.shields.io/badge/Software%20Architecture-7c3aed" alt="Software Architecture" title="Software Architecture" style="margin:5px;"/>
   <img src="https://img.shields.io/badge/Software%20Design-0891b2" alt="Software Design" title="Software Design" style="margin:5px;"/>
   <img src="https://img.shields.io/badge/Containers-ea580c" alt="Containers" title="Containers" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Business%20Case%20Development-be185d" alt="Business Case Development" title="Business Case Development" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Consultative%20Selling-16a34a" alt="Consultative Selling" title="Consultative Selling" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Customer%20Adoption-2563eb" alt="Customer Adoption" title="Customer Adoption" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Objection%20Handling-9333ea" alt="Objection Handling" title="Objection Handling" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Sales%20Qualification-dc2626" alt="Sales Qualification" title="Sales Qualification" style="margin:5px;"/>
-  <img src="https://img.shields.io/badge/Stakeholder%20Engagement-d97706" alt="Stakeholder Engagement" title="Stakeholder Engagement" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Amazon%20Web%20Services%20(AWS)-be185d" alt="Amazon Web Services (AWS)" title="Amazon Web Services (AWS)" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Business%20Case%20Development-16a34a" alt="Business Case Development" title="Business Case Development" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Consultative%20Selling-2563eb" alt="Consultative Selling" title="Consultative Selling" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Customer%20Adoption-9333ea" alt="Customer Adoption" title="Customer Adoption" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Objection%20Handling-dc2626" alt="Objection Handling" title="Objection Handling" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Sales%20Qualification-d97706" alt="Sales Qualification" title="Sales Qualification" style="margin:5px;"/>
+  <img src="https://img.shields.io/badge/Stakeholder%20Engagement-0f766e" alt="Stakeholder Engagement" title="Stakeholder Engagement" style="margin:5px;"/>
 </div>
 <!-- END_SECTION:credly-skills -->
 
